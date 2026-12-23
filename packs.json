@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "sounds": [
+    {"id": "y", "label": "Y · two streams meet in the centre", "file": "sfx_portal_y.m4a", "kind": "portal"},
+    {"id": "compass", "label": "Compass · sunset far and near", "file": "sfx_portal_compass.m4a", "kind": "portal"},
+    {"id": "instr", "label": "Real instruments · gong, harp, timpani", "file": "sfx_portal_instr.m4a", "kind": "portal"},
+    {"id": "yfal", "label": "Y · studio water (FAL)", "file": "sfx_portal_yfal.m4a", "kind": "portal"}
+  ]
+}
