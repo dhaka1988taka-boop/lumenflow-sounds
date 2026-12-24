@@ -1,6 +1,14 @@
 {
- "version": 2,
+ "version": 3,
  "tracks": [
+  {
+   "id": "seed_stem",
+   "title": "The Seed and the Stem",
+   "subtitle": "A seed at the heart point, a stem grows to the throat and opens; its two ends flip between the sun and the dark. Headphones.",
+   "category": "Relax",
+   "minutes": 3,
+   "url": "https://raw.githubusercontent.com/dhaka1988taka-boop/lumenflow-sounds/main/seed_and_stem.m4a"
+  },
   {
    "id": "chest_curtain",
    "title": "Chest to Eyes: the Curtain",
