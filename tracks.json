@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "tracks": [
+  {
+   "id": "lotus_throat",
+   "title": "Lotus from the Throat",
+   "subtitle": "A light starts in the throat, rises, and a lotus opens ring by ring and turns. Real instruments. Headphones.",
+   "category": "Relax",
+   "minutes": 3,
+   "url": "https://raw.githubusercontent.com/dhaka1988taka-boop/lumenflow-sounds/main/lotus_from_the_throat.m4a"
+  },
+  {
+   "id": "waterlily_mature",
+   "title": "Water Lily",
+   "subtitle": "A dot in the dark, the face points turning, a deep well, then a closed lily opens from the top. Headphones.",
+   "category": "Relax",
+   "minutes": 3,
+   "url": "https://raw.githubusercontent.com/dhaka1988taka-boop/lumenflow-sounds/main/water_lily_mature.m4a"
+  }
+ ]
+}
