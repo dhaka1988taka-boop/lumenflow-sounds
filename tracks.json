@@ -1,6 +1,14 @@
 {
- "version": 1,
+ "version": 2,
  "tracks": [
+  {
+   "id": "chest_curtain",
+   "title": "Chest to Eyes: the Curtain",
+   "subtitle": "Focus on the chest, wander, into the mouth, the two eyes, then a curtain opens to another world. Headphones.",
+   "category": "Relax",
+   "minutes": 3,
+   "url": "https://raw.githubusercontent.com/dhaka1988taka-boop/lumenflow-sounds/main/chest_to_eyes_curtain.m4a"
+  },
   {
    "id": "lotus_throat",
    "title": "Lotus from the Throat",
