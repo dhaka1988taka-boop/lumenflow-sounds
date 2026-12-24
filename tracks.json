@@ -1,6 +1,14 @@
 {
- "version": 3,
+ "version": 4,
  "tracks": [
+  {
+   "id": "half_half",
+   "title": "Half and Half (Bird Mode)",
+   "subtitle": "Like migrating birds: one half of the head rests while the other stays awake, then they trade; you rest in the middle. Headphones.",
+   "category": "Relax",
+   "minutes": 3,
+   "url": "https://raw.githubusercontent.com/dhaka1988taka-boop/lumenflow-sounds/main/half_and_half.m4a"
+  },
   {
    "id": "seed_stem",
    "title": "The Seed and the Stem",
